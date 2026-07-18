@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @nodedropweb
 - 👀 I’m interested in cool stuff related to Drupal
-- 🌱 I’m currently learning Drupal Themeing
+
   
 
 <!---
