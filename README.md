@@ -28,7 +28,9 @@ Mein Schwerpunkt liegt darauf, **Drupal** zugänglicher, verständlicher und ein
 #### 🔗 Hier findest du mich
 * **Drupal.org:** [drupal.org/u/horvan](https://www.drupal.org/u/horvan)
 * **Deutsche Lokalisierung:** [localize.drupal.de](https://localize.drupal.de/)
+* **Drupal e.V.:** [cloud.drupal.de/u/joachim.namyslo](https://cloud.drupal.de/u/joachim.namyslo)
 * **GitHub:** [@nodedropweb](https://github.com/nodedropweb)
+* **TeamSpeak-Community:** [wskg.de](https://wskg.de/) – *Wir sind keine Gilde*
 
 ---
 
@@ -60,4 +62,6 @@ I focus on making **Drupal** more accessible, localized, and beginner-friendly �
 #### 🔗 Find me online
 * **Drupal.org:** [drupal.org/u/horvan](https://www.drupal.org/u/horvan)
 * **German Localization:** [localize.drupal.de](https://localize.drupal.de/)
+* **Drupal e.V.:** [cloud.drupal.de/u/joachim.namyslo](https://cloud.drupal.de/u/joachim.namyslo)
 * **GitHub:** [@nodedropweb](https://github.com/nodedropweb)
+* **TeamSpeak community:** [wskg.de](https://wskg.de/) – *Wir sind keine Gilde*
